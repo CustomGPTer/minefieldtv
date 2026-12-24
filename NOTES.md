@@ -1,9 +1,10 @@
-Minefield TV 1.0.4: steadier phones, and games that wait for you.
+Minefield TV 1.0.5: every name in full, and tidier pages on phones.
 
-- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the clock stops and the game waits until you carry on.
-- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
-- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
+- **Names are shown in full** on phones and on the TV. A long one takes a second line, or is drawn a little smaller, instead of ending in dots.
+- **Three Lives on a phone** has the hearts on a line of their own, so the I'm away and options buttons no longer run into each other.
+- **Taking turns with three or four players:** each name has its own line under the picture and points.
+- **The waiting room:** the I'm away button no longer covers the TV badge on narrow phones.
+- **Open and Flag** have more room round their words, and the phone pages make space for larger text.
 
 Everything saved on the TV stays when you update.
 
