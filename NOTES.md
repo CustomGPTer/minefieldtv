@@ -1,12 +1,12 @@
-Minefield TV 1.0.3: easier to read on the light themes.
+Minefield TV 1.0.4: steadier phones, and games that wait for you.
 
-- Grey small print is darker on Arctic and Paper, on the TV and on phones.
-- On phones, the bar that says what the TV is showing, or whose turn it is, is pale on the light themes, so its writing stands out.
-- On phones, labels on blue are white where the blue is dark, such as the hint count and the Flag button on Paper and Retro '95.
-- The dark themes look the same as before.
+- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the clock stops and the game waits until you carry on.
+- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
+- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
 
-Your players, scores and unfinished games are kept when you update.
+Everything saved on the TV stays when you update.
 
-Needs Android 8 or later. No adverts, no account, no tracking.
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
 
 Details and downloads: https://torusapps.com/minefieldtv/
