@@ -1,31 +1,10 @@
-Minefield TV 1.0.1: fixes for joining, keeping games and fair play.
+Minefield TV 1.0.2: coloured writing you can read on the light themes.
 
-Joining and phones
-- The code to scan now appears as soon as the TV's Wi-Fi connects, and changes if the TV's address does.
-- A phone that's asleep keeps its next game and its place in a rematch. The game waits for it.
-- A phone that drops off the Wi-Fi is noticed within 15 seconds, and never holds the game up.
-- Start a game before anyone has joined, and the first person to join can play it on their phone.
-- The TV remote no longer plays other people's turns. If a phone runs flat, press Back and choose to play with the remote.
-
-Fair play
-- Easy, Medium and Hard computer players are now three clearly different strengths.
-- The first turn is drawn at random, then goes round. Level on points and mines goes to whoever started later.
-- One square a turn means one square: pressing a number no longer opens several at once in Take turns.
-- Turn limits count from the first turn, and a pause no longer resets them.
-- Time Attack and Endless count your thinking time before each new field, and a pause between fields works.
-- Playing the same field again counts as practice, so it can't set a personal best.
-
-Keeping games
-- Up to eight unfinished games are kept for each player, and today's daily or a campaign level carries on where you left it.
-- Play again works after carrying on with a shared game.
-- If someone leaves part way, their own game is kept for them.
-
-On the TV
-- Bigger small print, clearer colours on the light themes, and scores that stay up while a message shows.
-- Holding OK works like OK on every menu.
-- Settings and board codes close by themselves when a player carries on from their phone.
-- Replays of timed-out games show the ending, and a Practice mine can be taken back from the phone.
-- Custom fields no longer come out as solid blocks of mines.
+- On Arctic, Paper and Retro '95, all orange, blue, green and red writing is darker, so it can be read from the sofa. That covers the clock, mines left, times, scores, stats, achievements and messages.
+- Campaign chapter numbers and titles were almost invisible on those themes. They're clear now.
+- The odds in Practice are dark figures on their coloured squares, on the TV and on phones.
+- The phone pages have the same darker colours when the TV uses a light theme.
+- Buttons, stars and flags keep their bright colours, and the dark themes look the same as before.
 
 Your players, scores and unfinished games are kept when you update.
 
