@@ -1,9 +1,7 @@
-Minefield TV 1.0.6: phones stay awake during a game.
+Minefield TV 1.0.7
 
-- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Minefield TV follows your TV's language, or pick one in Settings > Language.
 
-Everything saved on the TV stays when you update.
-
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/minefieldtv/
+Nothing else has changed. Install over your current Minefield TV to keep everything.
